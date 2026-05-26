@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+tmp/
+logs/
+*.log
+data/*.sqlite
+data/*.sqlite-*
+*.mp3
+*.wav
+*.ogg
+*.m4a
+whisper_test_log.txt
+*_log.txt
+projeto Atlas/
+.DS_Store
+Thumbs.db
